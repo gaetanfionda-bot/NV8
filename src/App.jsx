@@ -1,0 +1,1 @@
+export default function App(){return <h1>NIGHT VISION MODULE 1 OK</h1>}
